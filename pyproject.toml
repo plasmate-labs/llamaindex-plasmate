@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-readers-plasmate"
+version = "0.1.0"
+description = "LlamaIndex reader for Plasmate SOM, providing structured web content for AI agents"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+authors = [
+    { name = "Plasmate Labs" }
+]
+keywords = ["llama-index", "plasmate", "som", "web", "reader", "ai", "agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "llama-index-core>=0.10.0",
+    "requests>=2.25.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/plasmate-labs/llamaindex-plasmate"
+Documentation = "https://docs.plasmate.app"
+Repository = "https://github.com/plasmate-labs/llamaindex-plasmate"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["llama_index_plasmate"]
